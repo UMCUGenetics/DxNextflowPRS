@@ -47,6 +47,14 @@ jobs:
           mkdir -p $NXF_SINGULARITY_CACHEDIR
           mkdir -p $NXF_SINGULARITY_LIBRARYDIR
 
+      - name: Cache Singularity images
+        uses: actions/cache@v4
+        with:
+          path: ${{ github.workspace }}/.singularity
+          key: singularity-${{ hashFiles('**/modules/**/*.nf') }}
+          restore-keys: |
+            singularity-
+
       - name: Run Tests - Only Changed
         if: ${{ github.event_name == 'pull_request' }}
         run: |
