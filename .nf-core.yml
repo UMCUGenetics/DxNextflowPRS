@@ -1,56 +1,29 @@
 bump_version: null
 lint:
-  files_exist:
-    - conf/igenomes.config
-    - conf/igenomes_ignored.config
-    - conf/igenomes.config
-    - conf/igenomes_ignored.config
-    - conf/test_full.config
-    - CODE_OF_CONDUCT.md
-    - assets/nf-core-dxnextflowprs_logo_light.png
-    - assets/nf-core-DxNextflowPRS_logo_light.png 
-    - docs/images/nf-core-dxnextflowprs_logo_light.png
-    - docs/images/nf-core-dxnextflowprs_logo_dark.png
-    - .github/ISSUE_TEMPLATE/config.yml
-    - CHANGELOG.md
-    - docs/images/nf-core-DxNextflowPRS_logo_light.png
-    - docs/images/nf-core-DxNextflowPRS_logo_dark.png
-    - docs/output.md
-    - docs/README.md
-    - docs/usage.md
-    - .github/CONTRIBUTING.md
-    - .github/ISSUE_TEMPLATE/bug_report.yml
-    - .github/ISSUE_TEMPLATE/feature_request.yml
-    - .github/PULL_REQUEST_TEMPLATE.md
-    - .github/workflows/nf-test.yml
-    - .github/workflows/branch.yml
-    - .github/actions/get-shards/action.yml
-    - .github/actions/nf-test/action.yml
-    - .github/.dockstore.yml
-    - assets/email_template.txt
-    - assets/sendmail_template.txt 
+  # ── MODULE LINT ──────────────────────────────────────────────
+  modules:
+    # Globaal uitgeschakeld (geen conda in jullie pipeline)
+    - environment_yml
 
-  files_unchanged:
-    - .github/CONTRIBUTING.md
-    - .prettierignore
-    - .prettierignore
-    - .github/CONTRIBUTING.md
-    - .prettierignore
-    - .prettierignore
-    - CODE_OF_CONDUCT.md
-    - assets/nf-core-dxnextflowprs_logo_light.png
-    - docs/images/nf-core-dxnextflowprs_logo_light.png
-    - docs/images/nf-core-dxnextflowprs_logo_dark.png
-    - .github/ISSUE_TEMPLATE/bug_report.yml
-  multiqc_config:
-    - report_comment
-  nextflow_config:
-    - manifest.name
-    - manifest.homePage
-    - validation.help.beforeText
-    - validation.help.afterText
-    - validation.summary.beforeText
-    - validation.summary.afterText
+    # # Per custom module: schakel checks uit die nog niet af zijn
+    # # Vul aan met jouw echte module namen (pad relatief aan modules/local/)
+    # local/my_custom_module_a:
+    #   - module_tests   # nog geen nf-test snapshot
+    #   - meta_yml       # meta.yml nog niet aanwezig
+
+    # local/my_custom_module_b:
+    #   - module_tests   # nog geen nf-test snapshot
+
+  # ── SUBWORKFLOW LINT ─────────────────────────────────────────
+  subworkflows:
+    # Globaal uitgeschakeld
+    - environment_yml
+
+    # Per custom subworkflow
+    # local/my_custom_subworkflow_a:
+      # - subworkflow_tests  # nog geen nf-test snapshot
+      # - meta_yml           # meta.yml nog niet aanwezigfiles_exist:
+
 nf_core_version: 3.5.2
 org_path: null
 repository_type: pipeline
