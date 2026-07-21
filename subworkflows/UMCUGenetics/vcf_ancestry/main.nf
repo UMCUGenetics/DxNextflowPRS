@@ -5,7 +5,7 @@ include { BCFTOOLS_VIEW        } from '../../../modules/nf-core/bcftools/view/ma
 include { PLINK2_EXTRACT       } from '../../../modules/UMCUGenetics/plink2/extract/main'
 include { PLINK2_INDEPPAIRWISE } from '../../../modules/nf-core/plink2/indeppairwise/main'
 include { PLINK2_PCA           } from '../../../modules/nf-core/plink2/pca/main'
-include { PLINK2_VCFEXPANDED   } from '../../../modules/UMCUGenetics/plink2/vcfexpanded/main'
+include { PLINK2_VCFEXPANDED           } from '../../../modules/UMCUGenetics/plink2/vcfexpanded/main'
 
 workflow VCF_ANCESTRY {
     take:
@@ -37,7 +37,7 @@ workflow VCF_ANCESTRY {
 
     BCFTOOLS_MERGE(
         ch_merge_input,
-        ch_genome.join(ch_genome_index)
+        ch_genome.join(ch_genome_index).first()
     )
 
     PLINK2_VCFEXPANDED(

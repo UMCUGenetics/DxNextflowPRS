@@ -91,7 +91,7 @@
                     },
                     "vcf_ancestry": {
                         "branch": "main",
-                        "git_sha": "51916a0d3d261e31232273091866640de86f604c",
+                        "git_sha": "faa1f49f12eeaa0f17d0d8a25b407c5e92f864b3",
                         "installed_by": ["bam_prs"]
                     },
                     "vcf_prs_score": {
@@ -132,7 +132,7 @@
                     },
                     "plink2/indeppairwise": {
                         "branch": "master",
-                        "git_sha": "f84336b7fa91a65aa61d215b8c109fbb8e4b4ac6",
+                        "git_sha": "6d46786420b4d7bc88eba026eb389c0c5535d120",
                         "installed_by": ["modules", "vcf_ancestry"]
                     },
                     "plink2/pca": {
