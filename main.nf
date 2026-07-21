@@ -103,6 +103,6 @@ workflow {
 		params.plaintext_email,
 		params.outdir,
 		params.monochrome_logs,
-		PRS.out.multiqc_report,
+		MULTIQC.out.report.toList()
 	)
 }

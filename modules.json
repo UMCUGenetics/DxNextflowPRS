@@ -112,12 +112,12 @@
                     },
                     "bcftools/norm": {
                         "branch": "master",
-                        "git_sha": "6d46786420b4d7bc88eba026eb389c0c5535d120",
+                        "git_sha": "feef37435aea56816adf4b3bde1fc76aac327a8d",
                         "installed_by": ["bam_haplotypecaller_norm", "modules"]
                     },
                     "bcftools/sort": {
                         "branch": "master",
-                        "git_sha": "f17049e03697726ace7499d2fe342f892594f6f3",
+                        "git_sha": "feef37435aea56816adf4b3bde1fc76aac327a8d",
                         "installed_by": ["modules", "prs_intervals"]
                     },
                     "bcftools/view": {
@@ -138,7 +138,8 @@
                     "plink2/pca": {
                         "branch": "master",
                         "git_sha": "6d46786420b4d7bc88eba026eb389c0c5535d120",
-                        "installed_by": ["vcf_ancestry"]
+                        "installed_by": ["vcf_ancestry"],
+                        "patch": "modules/nf-core/plink2/pca/plink2-pca.diff"
                     }
                 }
             },
