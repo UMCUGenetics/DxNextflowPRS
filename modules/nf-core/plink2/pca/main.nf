@@ -2,14 +2,12 @@ process PLINK2_PCA {
     tag "$meta.id"
     label 'process_single'
     conda "${moduleDir}/environment.yml"
-    container "${workflow.containerEngine == 'singularity' && !task.ext.singularity_pull_docker_container
+    container "${workflow.containerEngine in ['singularity', 'apptainer'] && !task.ext.singularity_pull_docker_container
         ? 'https://depot.galaxyproject.org/singularity/plink2:2.00a5.10--h4ac6f70_0'
-        : 'biocontainers/plink2:2.00a5.10--h4ac6f70_0'}"
+        : 'quay.io/biocontainers/plink2:2.00a5.10--h4ac6f70_0'}"
 
     input:
-    tuple val(meta), path(pgen), path(psam), path(pvar)
-    val(npcs)
-    val(use_approx)
+    tuple val(meta), val(npcs), val(use_approx), path(pgen), path(psam), path(pvar)
 
     output:
     tuple val(meta), path("*.eigenvec"), emit: evecfile
@@ -43,7 +41,7 @@ process PLINK2_PCA {
     stub:
     def prefix = task.ext.prefix ?: "${meta.id}"
     """
-    touch ${prefix}.eigenvec ${prefix}.eigenval ${prefix}.log
+    touch ${prefix}.eigenvec ${prefix}.eigenval
 
     cat <<-END_VERSIONS > versions.yml
     "${task.process}":

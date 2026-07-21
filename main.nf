@@ -6,11 +6,18 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 */
 
-include { PRS } from './workflows/prs'
+include { MULTIQC } from './modules/nf-core/multiqc/main'
 
-include { CALC_SCORES             } from './subworkflows/local/calc_scores/main'
+include { BAM_PRS                 } from './subworkflows/UMCUGenetics/bam_prs/main'
+include { VCF_PRS_SCORE           } from './subworkflows/UMCUGenetics/vcf_prs_score/main'
 include { PIPELINE_INITIALISATION } from './subworkflows/local/utils_nfcore_prs_pipeline'
 include { PIPELINE_COMPLETION     } from './subworkflows/local/utils_nfcore_prs_pipeline'
+
+include { paramsSummaryMap       } from 'plugin/nf-schema'
+include { paramsSummaryMultiqc   } from './subworkflows/nf-core/utils_nfcore_pipeline'
+include { softwareVersionsToYAML } from './subworkflows/nf-core/utils_nfcore_pipeline'
+include { methodsDescriptionText } from './subworkflows/local/utils_nfcore_prs_pipeline'
+
 
 /*
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -32,8 +39,7 @@ workflow CALC_SCORES_ONLY {
             [ [id: vcf.getSimpleName(), model_id: model_id, mu: params.model_mu, sd: params.model_sd ], vcf ] }
 
 
-
-    CALC_SCORES(ch_vcf, ch_normalised_model)
+    VCF_PRS_SCORE(ch_vcf, ch_normalised_model)
 }
 
 workflow {
@@ -53,7 +59,40 @@ workflow {
 	//
 	// WORKFLOW: Run main workflow
 	//
-	PRS(PIPELINE_INITIALISATION.out.samplesheet)
+	BAM_PRS(PIPELINE_INITIALISATION.out.samplesheet)
+
+
+
+    //
+    //
+    // MULTIQC
+    //
+    ch_multiqc_files = Channel.empty()
+
+    ch_multiqc_config = Channel
+        .fromPath("$projectDir/assets/multiqc_config.yml", checkIfExists: true)
+    ch_multiqc_custom_config = params.multiqc_config ?
+        Channel.fromPath(params.multiqc_config, checkIfExists: true) :
+        Channel.empty()
+    ch_multiqc_logo = params.multiqc_logo ?
+        Channel.fromPath(params.multiqc_logo, checkIfExists: true) :
+        Channel.empty()
+
+    summary_params      = paramsSummaryMap(
+        workflow, parameters_schema: "nextflow_schema.json")
+    ch_workflow_summary = Channel.value(paramsSummaryMultiqc(summary_params))
+    ch_multiqc_files = ch_multiqc_files.mix(
+        ch_workflow_summary.collectFile(name: 'workflow_summary_mqc.yaml'))
+    // ch_multiqc_files = ch_multiqc_files.mix(ch_collated_versions)
+    ch_multiqc_files = ch_multiqc_files.mix(BAM_PRS.out.PRS_mqc)
+    MULTIQC (
+        ch_multiqc_files.collect(),
+        ch_multiqc_config.toList(),
+        ch_multiqc_custom_config.toList(),
+        ch_multiqc_logo.toList(),
+        [],
+        []
+    )
 
 	//
 	// SUBWORKFLOW: Run completion tasks
