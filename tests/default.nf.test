@@ -18,7 +18,7 @@ nextflow_pipeline{
             assertAll(
                 { assert workflow.success },
                 { assert snapshot(
-                    removeNextflowVersion("$outputDir/pipeline_info/nf_core_demo_software_mqc_versions.yml")
+                    removeNextflowVersion("$outputDir/pipeline_info/prs_software_mqc_versions.yml")
                 ).match()  }
             )
             

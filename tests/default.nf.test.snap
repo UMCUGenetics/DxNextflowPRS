@@ -2,13 +2,72 @@
     "Run stubbed pipeline": {
         "content": [
             {
-                
+                "ANCESTRY_CALC": {
+                    "ancestry_knn": "1.0.0"
+                },
+                "ANCESTRY_MERGE": {
+                    "ancestry_knn": "1.0.0"
+                },
+                "BCFTOOLS_MERGE": {
+                    "bcftools": "1.23.1"
+                },
+                "BCFTOOLS_NORM": {
+                    "bcftools": "1.23.1"
+                },
+                "BCFTOOLS_SORT": {
+                    "bcftools": "1.23.1"
+                },
+                "BCFTOOLS_VIEW": {
+                    "bcftools": "1.23.1"
+                },
+                "GATK4_HAPLOTYPECALLERALLELES": {
+                    "gatk4": "4.6.1.0"
+                },
+                "PGSCATALOG_COMBINE": {
+                    "pgscatalog_combine": "1.4.4"
+                },
+                "PGSCATALOG_MATCH": {
+                    "pgscatalog_match": "1.4.4"
+                },
+                "PLINK2_EXTRACT": {
+                    "plink2": "2.00a2.3LM"
+                },
+                "PLINK2_INDEPPAIRWISE": {
+                    "plink2": "2.00a5.10LM"
+                },
+                "PLINK2_PCA": {
+                    "plink2": "2.00a5.10LM"
+                },
+                "PLINK2_SCOREEXPANDED": {
+                    "plink2": "2.00a2.3LM"
+                },
+                "PLINK2_VCFEXPANDED": {
+                    "plink2": "2.00a2.3LM"
+                },
+                "PRSUTILS_GETVCF": {
+                    "gatk_vcf": "1.0.0"
+                },
+                "PRSUTILS_MERGEPRSMQC": {
+                    "prs_utils_merge_prs_mqc": "1.0.0"
+                },
+                "PRSUTILS_NORM": {
+                    "prs_utils_norm": "1.0.0"
+                },
+                "PRSUTILS_SAMPLEQC": {
+                    "prs_utils_sample_qc": "1.0.0"
+                },
+                "PRSUTILS_SNPLIST": {
+                    "SNPlist": "1.0.0"
+                },
+                "Workflow": {
+                    "UMCUGenetics/DxNextflowPRS": "v1.1.2"
+                }
             }
         ],
         "meta": {
             "nf-test": "0.9.3",
-            "nextflow": "25.04.7"
+            "nextflow": "25.10.4"
         },
-        "timestamp": "2026-02-16T10:28:57.934221"
+        "timestamp": "2026-07-23T15:38:48.001837"
     }
 }
