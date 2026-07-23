@@ -91,7 +91,7 @@
                     },
                     "vcf_ancestry": {
                         "branch": "main",
-                        "git_sha": "faa1f49f12eeaa0f17d0d8a25b407c5e92f864b3",
+                        "git_sha": "be71f7ece87c0da636985b934699f15db1271fdc",
                         "installed_by": ["bam_prs"]
                     },
                     "vcf_prs_score": {
