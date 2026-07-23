@@ -110,7 +110,7 @@
                     },
                     "bam_prs": {
                         "branch": "main",
-                        "git_sha": "82784d3c6460475b78badc6bda5f2de01ffb3b02",
+                        "git_sha": "7228bda2f963ed5d61e547437b9ca66a566be0cd",
                         "installed_by": [
                             "subworkflows"
                         ]
