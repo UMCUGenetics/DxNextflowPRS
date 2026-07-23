@@ -76,7 +76,7 @@
                 "UMCUGenetics": {
                     "bam_haplotypecaller_norm": {
                         "branch": "main",
-                        "git_sha": "29c117e57ff9ddb64f70b7582a205f87b8921122",
+                        "git_sha": "ed5456578e8ae7e0bf82dd2599736fa942de3800",
                         "installed_by": ["bam_prs"]
                     },
                     "bam_prs": {
