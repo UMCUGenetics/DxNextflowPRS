@@ -8,67 +8,94 @@
                     "ancestry/calc": {
                         "branch": "main",
                         "git_sha": "29c117e57ff9ddb64f70b7582a205f87b8921122",
-                        "installed_by": ["vcf_ancestry"]
+                        "installed_by": [
+                            "vcf_ancestry"
+                        ]
                     },
                     "ancestry/merge": {
                         "branch": "main",
                         "git_sha": "29c117e57ff9ddb64f70b7582a205f87b8921122",
-                        "installed_by": ["vcf_ancestry"]
+                        "installed_by": [
+                            "vcf_ancestry"
+                        ]
                     },
                     "gatk4/haplotypecalleralleles": {
                         "branch": "main",
                         "git_sha": "a4b6d1b3e3bd7e4699d9a90cc664f00f13fb50d9",
-                        "installed_by": ["bam_haplotypecaller_norm"]
+                        "installed_by": [
+                            "bam_haplotypecaller_norm"
+                        ]
                     },
                     "pgscatalog/combine": {
                         "branch": "main",
-                        "git_sha": "043249965ffbc07ea372fd60ff0ec8af2078ecb2",
-                        "installed_by": ["prs_intervals"]
+                        "git_sha": "e6c02e3db18f9d33c426569e0e049bbda96b296f",
+                        "installed_by": [
+                            "prs_intervals"
+                        ]
                     },
                     "pgscatalog/match": {
                         "branch": "main",
-                        "git_sha": "29c117e57ff9ddb64f70b7582a205f87b8921122",
-                        "installed_by": ["vcf_prs_score"]
+                        "git_sha": "e6c02e3db18f9d33c426569e0e049bbda96b296f",
+                        "installed_by": [
+                            "vcf_prs_score"
+                        ]
                     },
                     "plink2/extract": {
                         "branch": "main",
                         "git_sha": "a4b6d1b3e3bd7e4699d9a90cc664f00f13fb50d9",
-                        "installed_by": ["vcf_ancestry"]
+                        "installed_by": [
+                            "vcf_ancestry"
+                        ]
                     },
                     "plink2/scoreexpanded": {
                         "branch": "main",
                         "git_sha": "a4b6d1b3e3bd7e4699d9a90cc664f00f13fb50d9",
-                        "installed_by": ["vcf_prs_score"]
+                        "installed_by": [
+                            "vcf_prs_score"
+                        ]
                     },
                     "plink2/vcfexpanded": {
                         "branch": "main",
                         "git_sha": "a4b6d1b3e3bd7e4699d9a90cc664f00f13fb50d9",
-                        "installed_by": ["vcf_ancestry", "vcf_prs_score"]
+                        "installed_by": [
+                            "vcf_ancestry",
+                            "vcf_prs_score"
+                        ]
                     },
                     "prsutils/getvcf": {
                         "branch": "main",
-                        "git_sha": "29c117e57ff9ddb64f70b7582a205f87b8921122",
-                        "installed_by": ["prs_intervals"]
+                        "git_sha": "e6c02e3db18f9d33c426569e0e049bbda96b296f",
+                        "installed_by": [
+                            "prs_intervals"
+                        ]
                     },
                     "prsutils/mergeprsmqc": {
                         "branch": "main",
-                        "git_sha": "29c117e57ff9ddb64f70b7582a205f87b8921122",
-                        "installed_by": ["bam_prs"]
+                        "git_sha": "e6c02e3db18f9d33c426569e0e049bbda96b296f",
+                        "installed_by": [
+                            "bam_prs"
+                        ]
                     },
                     "prsutils/norm": {
                         "branch": "main",
-                        "git_sha": "29c117e57ff9ddb64f70b7582a205f87b8921122",
-                        "installed_by": ["vcf_prs_score"]
+                        "git_sha": "e6c02e3db18f9d33c426569e0e049bbda96b296f",
+                        "installed_by": [
+                            "vcf_prs_score"
+                        ]
                     },
                     "prsutils/sampleqc": {
                         "branch": "main",
-                        "git_sha": "a4b6d1b3e3bd7e4699d9a90cc664f00f13fb50d9",
-                        "installed_by": ["bam_prs"]
+                        "git_sha": "e6c02e3db18f9d33c426569e0e049bbda96b296f",
+                        "installed_by": [
+                            "bam_prs"
+                        ]
                     },
                     "prsutils/snplist": {
                         "branch": "main",
-                        "git_sha": "29c117e57ff9ddb64f70b7582a205f87b8921122",
-                        "installed_by": ["prs_intervals"]
+                        "git_sha": "e6c02e3db18f9d33c426569e0e049bbda96b296f",
+                        "installed_by": [
+                            "prs_intervals"
+                        ]
                     }
                 }
             },
@@ -76,28 +103,38 @@
                 "UMCUGenetics": {
                     "bam_haplotypecaller_norm": {
                         "branch": "main",
-                        "git_sha": "ed5456578e8ae7e0bf82dd2599736fa942de3800",
-                        "installed_by": ["bam_prs"]
+                        "git_sha": "e6c02e3db18f9d33c426569e0e049bbda96b296f",
+                        "installed_by": [
+                            "bam_prs"
+                        ]
                     },
                     "bam_prs": {
                         "branch": "main",
                         "git_sha": "7228bda2f963ed5d61e547437b9ca66a566be0cd",
-                        "installed_by": ["subworkflows"]
+                        "installed_by": [
+                            "subworkflows"
+                        ]
                     },
                     "prs_intervals": {
                         "branch": "main",
                         "git_sha": "29c117e57ff9ddb64f70b7582a205f87b8921122",
-                        "installed_by": ["bam_prs"]
+                        "installed_by": [
+                            "bam_prs"
+                        ]
                     },
                     "vcf_ancestry": {
                         "branch": "main",
                         "git_sha": "be71f7ece87c0da636985b934699f15db1271fdc",
-                        "installed_by": ["bam_prs"]
+                        "installed_by": [
+                            "bam_prs"
+                        ]
                     },
                     "vcf_prs_score": {
                         "branch": "main",
                         "git_sha": "29c117e57ff9ddb64f70b7582a205f87b8921122",
-                        "installed_by": ["bam_prs"]
+                        "installed_by": [
+                            "bam_prs"
+                        ]
                     }
                 }
             }
@@ -108,37 +145,54 @@
                     "bcftools/merge": {
                         "branch": "master",
                         "git_sha": "feef37435aea56816adf4b3bde1fc76aac327a8d",
-                        "installed_by": ["vcf_ancestry"]
+                        "installed_by": [
+                            "vcf_ancestry"
+                        ]
                     },
                     "bcftools/norm": {
                         "branch": "master",
                         "git_sha": "feef37435aea56816adf4b3bde1fc76aac327a8d",
-                        "installed_by": ["bam_haplotypecaller_norm", "modules"]
+                        "installed_by": [
+                            "bam_haplotypecaller_norm",
+                            "modules"
+                        ]
                     },
                     "bcftools/sort": {
                         "branch": "master",
                         "git_sha": "feef37435aea56816adf4b3bde1fc76aac327a8d",
-                        "installed_by": ["modules", "prs_intervals"]
+                        "installed_by": [
+                            "modules",
+                            "prs_intervals"
+                        ]
                     },
                     "bcftools/view": {
                         "branch": "master",
                         "git_sha": "feef37435aea56816adf4b3bde1fc76aac327a8d",
-                        "installed_by": ["vcf_ancestry"]
+                        "installed_by": [
+                            "vcf_ancestry"
+                        ]
                     },
                     "multiqc": {
                         "branch": "master",
                         "git_sha": "cf17ca47590cc578dfb47db1c2a44ef86f89976d",
-                        "installed_by": ["modules"]
+                        "installed_by": [
+                            "modules"
+                        ]
                     },
                     "plink2/indeppairwise": {
                         "branch": "master",
                         "git_sha": "6d46786420b4d7bc88eba026eb389c0c5535d120",
-                        "installed_by": ["modules", "vcf_ancestry"]
+                        "installed_by": [
+                            "modules",
+                            "vcf_ancestry"
+                        ]
                     },
                     "plink2/pca": {
                         "branch": "master",
                         "git_sha": "6d46786420b4d7bc88eba026eb389c0c5535d120",
-                        "installed_by": ["vcf_ancestry"],
+                        "installed_by": [
+                            "vcf_ancestry"
+                        ],
                         "patch": "modules/nf-core/plink2/pca/plink2-pca.diff"
                     }
                 }
@@ -148,17 +202,23 @@
                     "utils_nextflow_pipeline": {
                         "branch": "master",
                         "git_sha": "3aa0aec1d52d492fe241919f0c6100ebf0074082",
-                        "installed_by": ["subworkflows"]
+                        "installed_by": [
+                            "subworkflows"
+                        ]
                     },
                     "utils_nfcore_pipeline": {
                         "branch": "master",
                         "git_sha": "1b6b9a3338d011367137808b49b923515080e3ba",
-                        "installed_by": ["subworkflows"]
+                        "installed_by": [
+                            "subworkflows"
+                        ]
                     },
                     "utils_nfschema_plugin": {
                         "branch": "master",
                         "git_sha": "bbd5a41f4535a8defafe6080e00ea74c45f4f96c",
-                        "installed_by": ["subworkflows"]
+                        "installed_by": [
+                            "subworkflows"
+                        ]
                     }
                 }
             }
