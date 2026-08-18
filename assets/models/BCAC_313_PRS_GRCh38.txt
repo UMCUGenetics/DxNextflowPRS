@@ -93,7 +93,7 @@ chr_name	chr_position	effect_allele	other_allele	effect_weight	allelefrequency_e
 4	175847436	A	C	0.0348	0.3433	liftover		4	174926285	
 4	187503758	T	A	0.0357	0.4471	liftover		4	186582604	
 4	38784633	T	G	0.0489	0.2493	liftover		4	38783012	
-4	84370124	TA	TAA	-0.0464	0.5324	liftover		4	83448971	
+4	84370124	T	TA	-0.0464	0.5324	liftover		4	83448971	
 4	89240476	A	G	0.0352	0.4395	liftover		4	88319324	
 4	92594859	T	TTCTTTC	-0.0407	0.4445	liftover		4	91673708	
 5	104300273	T	G	-0.0487	0.181	liftover		5	104964572	
@@ -325,7 +325,7 @@ chr_name	chr_position	effect_allele	other_allele	effect_weight	allelefrequency_e
 22	29135543	A	G	0.0654	0.087	liftover		22	28739555	
 22	29203724	T	C	0.1405	0.0209	liftover		22	28807736	
 22	29551872	G	A	-0.1716	0.9846	liftover		22	29155884	
-22	38583315	AAAAGAAAG	AAAAG	-0.0471	0.2805	liftover		22	38187308	
+22	38583315	AAAAG	A	-0.0471	0.2805	liftover		22	38187308	
 22	39343916	A	T	0.0407	0.2541	liftover		22	38947911	
 22	40904707	C	CT	0.1148	0.1099	liftover		22	40508703	
 22	43433100	T	C	-0.06	0.1144	liftover		22	43037094	
