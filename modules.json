@@ -40,7 +40,7 @@
                     },
                     "plink2/extract": {
                         "branch": "master",
-                        "git_sha": "41dfa3f7c0ffabb96a6a813fe321c6d1cc5b6e46",
+                        "git_sha": "8db8df5109b3133db8ef72dc6604a552a2eb1bd9",
                         "installed_by": ["modules"],
                         "patch": "modules/nf-core/plink2/extract/plink2-extract.diff"
                     },
@@ -57,9 +57,8 @@
                     },
                     "plink2/score": {
                         "branch": "master",
-                        "git_sha": "41dfa3f7c0ffabb96a6a813fe321c6d1cc5b6e46",
-                        "installed_by": ["modules"],
-                        "patch": "modules/nf-core/plink2/score/plink2-score.diff"
+                        "git_sha": "8db8df5109b3133db8ef72dc6604a552a2eb1bd9",
+                        "installed_by": ["modules"]
                     },
                     "plink2/vcf": {
                         "branch": "master",
